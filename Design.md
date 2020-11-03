@@ -2,10 +2,16 @@
 
 The application opens a new window which prompts the user to choose a text file.
 
+## Environment
+The implementation is done using Python 3. tkinter and ttkthemes libraries are used for GUI. For plotting histogram matplotlib module of Python is used.
+
+## Design
 When the "Choose datafile..." button is pressed, a new frame opens which displays all the files and directories on your computer to choose from. 
 
 After a file is chosen, the user can perform the following four operations on the file:
-* Show Datafile: Displays the contents of the chosen text file
-* Show Stats: Displays the statistics of the file which includes the line, word, and character stats, the longest word in the file, and the frequencies of 10 most commonly occurring words.
-* Show Histogram: Displays a histogram of the words in the file corresponding to their frequencies.
+* Show Datafile: Displays the contents of the chosen text file.
+* Show Stats: Displays the statistics of the file which includes the line, word, and character stats, the longest word in the file, and the frequencies of 10 most commonly occurring words. This is done by looping through each line of file, splitting it and counting number of words and lines. 
+* Show Histogram: Displays a histogram of the words in the file corresponding to their frequencies. This is done by looping through each word of the file and maintaining a dictionary with key as the word and value as the frequency of the word. Finally a histogram is plotted using matplotlib module.
 * Refresh: Reloads the chosen file to include any updates that have been made to it.
+
+_The words present in file ignoredWords.txt are ignored during processing of file._
