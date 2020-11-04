@@ -14,7 +14,7 @@ After a file is chosen, the user can perform the following four operations on th
 * Show Histogram: Displays a histogram of the words in the file corresponding to their frequencies. This is done by looping through each word of the file and maintaining a dictionary with key as the word and value as the frequency of the word. Finally a histogram is plotted using matplotlib module.
 * Refresh: Reloads the chosen file to include any updates that have been made to it. To reload, current window is destroyed to open up new refreshed or updated window.
 
-After datafile is chosen, when the "Choose keyword file..." button is pressed, a new frame opens which displays all the files and directories on your computer to choose from.
+After datafile is chosen, Press "Choose keyword file..." button, a new frame opens which displays all the files and directories on your computer to choose from.
 
 After a keyword file is chosen, the user can perform the following operations:
 > to split the text(datafile) into sentences, 'nltk' library is used.
