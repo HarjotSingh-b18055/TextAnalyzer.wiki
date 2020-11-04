@@ -13,7 +13,7 @@ After a file is chosen, the user can perform the following four operations on th
 * Show Stats: Displays the statistics of the file which includes the line, word, and character stats, the longest word in the file, and the frequencies of 10 most commonly occurring words. This is done by looping through each line of file, splitting it and counting number of words and lines. 
 * Show Histogram: Displays a histogram of the words in the file corresponding to their frequencies. This is done by looping through each word of the file and maintaining a dictionary with key as the word and value as the frequency of the word. Finally a histogram is plotted using matplotlib module.
 * Refresh: Reloads the chosen file to include any updates that have been made to it.
-* Show keyword file: Displays all the keywords from the chosen keyword file.
-* Show keyword lines: Displays all the lines from chosen datafile which contain atleast one keyword from keyword file.
+* Show keyword file: Display all the keywords from the chosen keyword file.
+* Show keyword lines: Display all the lines from chosen datafile which contain atleast one keyword from keyword file.
 
 _The words present in file ignoredWords.txt are ignored during processing of file._
