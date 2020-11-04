@@ -17,7 +17,7 @@ After a file is chosen, the user can perform the following four operations on th
 When the "Choose keyword file..." button is pressed, a new frame opens which displays all the files and directories on your computer to choose from.
 
 After a keyword file is chosen, the user can perform the following operations:
-> to split the text into sentences, 'nltk' library is used.
+> to split the text(datafile) into sentences, 'nltk' library is used.
 * Show keyword file: Display all the keywords of the chosen keyword file. This is done by looping through each keyword in the keyword file.
 * Show keyword lines: Display all the lines from the chosen datafile which contains at least one keyword. From nltk library, sent_tokenize module is used to split the datafile into sentences. For each sentence, it is further splitted into words and a counter is used to count the number of keywords in a sentence by looping through each word in a sentence. For each sentence, if counter gets non zero value then line is displayed.
 
